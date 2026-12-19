@@ -20,7 +20,9 @@
     "@expo/vector-icons": "^15.0.0",
     "@supabase/supabase-js": "^2.57.0",
     "expo-secure-store": "~15.0.7",
-    "react-native-url-polyfill": "^2.0.0"
+    "react-native-url-polyfill": "^2.0.0",
+    "react-dom": "19.1.0",
+    "react-native-web": "^0.21.0"
   },
   "devDependencies": {
     "@types/react": "~19.1.10",
