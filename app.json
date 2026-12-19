@@ -15,6 +15,10 @@
     },
     "android": {
       "package": "com.creatorhub.app"
+    },
+    "web": {
+      "output": "single",
+      "bundler": "metro"
     }
   }
 }
