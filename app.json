@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "CreatorHub",
+    "slug": "creatorhub",
+    "scheme": "creatorhub",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "plugins": [
+      "expo-router"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.creatorhub.app"
+    },
+    "android": {
+      "package": "com.creatorhub.app"
+    }
+  }
+}
